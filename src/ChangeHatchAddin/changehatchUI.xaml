@@ -1,0 +1,23 @@
+<UserControl x:Class="ChangeHatchAddin.ChangeHatchUI"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Height="350" Width="300">
+    
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/> 
+            <RowDefinition Height="*"/>    
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Nháy đúp vào mẫu Hatch để đổi:" FontWeight="Bold" Margin="0,0,0,10"/>
+
+        <ListBox Grid.Row="1" Name="lstHatches" Margin="0,0,0,0" MouseDoubleClick="LstHatches_MouseDoubleClick">
+            <ListBoxItem Content="ANSI31"/>
+            <ListBoxItem Content="ANSI37"/>
+            <ListBoxItem Content="AR-CONC"/>
+            <ListBoxItem Content="AR-SAND"/>
+            <ListBoxItem Content="EARTH"/>
+            <ListBoxItem Content="SOLID"/>
+        </ListBox>
+    </Grid>
+</UserControl>

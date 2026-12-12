@@ -1,0 +1,16 @@
+<UserControl x:Class="ChangeLayerAddin.ChangeLayerUI"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Height="350" Width="300">
+    
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/> 
+            <RowDefinition Height="*"/>    
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Nháy đúp (Double-click) vào Layer để chuyển:" FontWeight="Bold" Margin="0,0,0,10"/>
+
+        <ListBox Grid.Row="1" Name="lstLayers" Margin="0,0,0,0" MouseDoubleClick="LstLayers_MouseDoubleClick"/>
+    </Grid>
+</UserControl>
