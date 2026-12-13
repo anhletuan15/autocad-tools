@@ -27,7 +27,7 @@ Gỡ bằng `Uninstall.bat`.
 
 Bundle gồm tất cả lệnh ở bảng trên, kể cả TOADOTAM, nên không cần NETLOAD riêng nữa.
 
-Thư mục `CADTools/` chứa cấu trúc bundle (PackageContents.xml, .cuix, script cài đặt); các file .dll
-không đưa vào repo mà nằm trong file Release.
+Thư mục `CADTools/` chứa cấu trúc bundle (PackageContents.xml, .cuix, script cài đặt); các file .dll đã build
+cũng có sẵn ở đây và trong file Release.
 
 Hướng dẫn chi tiết TOADOTAM: [`src/CircleCoordsAddin/README.md`](src/CircleCoordsAddin/README.md).
