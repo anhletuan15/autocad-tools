@@ -9,3 +9,5 @@ obj/
 *.bak
 *.dwl
 *.dwl2
+Build/
+Z-old/

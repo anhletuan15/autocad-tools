@@ -11,7 +11,8 @@ Bộ tool AutoCAD tự viết (C# .NET add-in và AutoLISP).
 | CL  | Đổi layer | `src/ChangeLayerAddin` |
 | AV  | Căn chỉnh viewport | `src/AlignviewportAddin`, `lisp/AV.lsp` |
 | VPR | Tự vẽ khung chữ nhật nét đứt bao viewport | `src/DrawViewportRectAddin`, `lisp/VPR.lsp` |
-| TOADOTAM | Lấy toạ độ tâm các đường tròn, đánh số và xuất ra Excel (.xlsx) | `src/CircleCoordsAddin` |
+| TOADOTAM / TDT | Lấy toạ độ tâm các đường tròn, đánh số và xuất ra Excel (.xlsx) | `src/CircleCoordsAddin` |
+| GCOPY / GPASTE | Copy / Paste group | (chỉ có bản build trong bundle) |
 
 Các file LISP khác: `colnum.lsp`, `colxy.lsp`, `colxy1.lsp`, `coxy.lsp`.
 
@@ -19,12 +20,14 @@ Các file LISP khác: `colnum.lsp`, `colxy.lsp`, `colxy1.lsp`, `coxy.lsp`.
 
 ## Cài đặt
 
-Tải `CADTools.zip` ở mục **Releases**, giải nén rồi chạy `Install.bat`
-(bundle được chép vào thư mục ApplicationPlugins của AutoCAD). Gỡ bằng `Uninstall.bat`.
+Yêu cầu AutoCAD 2025/2026. Tải `CADTools.zip` ở mục **Releases** (bản mới nhất), giải nén,
+**đóng AutoCAD** rồi chạy `Install.bat` (bundle được chép vào
+`%APPDATA%\Autodesk\ApplicationPlugins`). Mở lại AutoCAD, tab "CAD Tools" sẽ hiện trên Ribbon.
+Gỡ bằng `Uninstall.bat`.
 
-Thư mục `CADTools -2/` chứa cấu trúc bundle (PackageContents.xml, .cuix, script cài đặt); các file .dll không đưa vào repo mà nằm trong file Release.
+Bundle gồm tất cả lệnh ở bảng trên, kể cả TOADOTAM, nên không cần NETLOAD riêng nữa.
 
+Thư mục `CADTools/` chứa cấu trúc bundle (PackageContents.xml, .cuix, script cài đặt); các file .dll
+không đưa vào repo mà nằm trong file Release.
 
-### CircleCoordsAddin (TOADOTAM)
-
-Add-in riêng, chưa nằm trong bundle CADTools. Tải `CircleCoordsAddin.dll` ở mục **Releases**, trong AutoCAD gõ `NETLOAD` và chọn file đó, rồi gõ `TOADOTAM`. Hướng dẫn chi tiết: [`src/CircleCoordsAddin/README.md`](src/CircleCoordsAddin/README.md).
+Hướng dẫn chi tiết TOADOTAM: [`src/CircleCoordsAddin/README.md`](src/CircleCoordsAddin/README.md).
